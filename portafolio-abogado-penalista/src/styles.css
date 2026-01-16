@@ -1,0 +1,101 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --primary:#0b3d91;
+  --accent:#e9b44c;
+  --bg:#0f1724;
+  --text:#f7f7f7;
+}
+
+body{
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: #0b1020;
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Navbar */
+.navbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 28px;
+  background:linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.6));
+  position:sticky;
+  top:0;
+  z-index:50;
+}
+.nav-left{display:flex;align-items:center;gap:18px}
+.logo{height:48px;width:auto;cursor:pointer}
+.nav-links{display:flex;gap:18px}
+.nav-links a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:6px}
+.nav-links a:hover{background:rgba(255,255,255,0.04)}
+
+/* Home hero with video */
+.hero{
+  position:relative;
+  height:80vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+.hero video{
+  position:absolute;
+  top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  min-width:100%;
+  min-height:100%;
+  object-fit:cover;
+  filter:brightness(0.45);
+}
+.hero .overlay{
+  position:relative;
+  z-index:2;
+  text-align:center;
+  color:var(--text);
+  padding:24px;
+}
+.hero h1{font-size:3rem;margin-bottom:8px}
+.hero p{font-size:1.25rem;opacity:0.9;margin-bottom:16px}
+.cta{display:inline-block;padding:12px 20px;border-radius:8px;background:var(--accent);color:#222;text-decoration:none;font-weight:600}
+
+/* Content sections */
+.container{max-width:1100px;margin:32px auto;padding:0 18px}
+
+/* Footer */
+.footer{
+  background:#071022;
+  padding:28px;
+  color: #cfd8e3;
+  display:flex;
+  justify-content:space-between;
+  gap:18px;
+  flex-wrap:wrap;
+}
+.footer .col{min-width:200px}
+
+/* WhatsApp button */
+.whatsapp{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:60;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:12px 14px;
+  border-radius:999px;
+  background:#25D366;
+  color:#fff;
+  text-decoration:none;
+  box-shadow:0 6px 18px rgba(0,0,0,0.2);
+  font-weight:600;
+}
+
+/* Responsive */
+@media(max-width:700px){
+  .hero h1{font-size:2rem}
+  .nav-links{display:none}
+  .logo{height:40px}
+}
